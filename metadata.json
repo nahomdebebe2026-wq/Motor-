@@ -1,6 +1,0 @@
-{
-  "name": "Motora Ethiopia",
-  "description": "MOTORA ETHIOPIA (ሞቶራ ኢትዮጵያ) — Premium Ethiopian automotive showroom demonstration platform.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
